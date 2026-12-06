@@ -1,0 +1,9 @@
+step,rows
+Raw rows,541909
+Removed exact duplicate rows,5268
+Descriptions filled from StockCode,1345
+Excluded: non-product codes,2989
+Excluded: non-positive qty/price,2480
+Excluded: reversed orders (both sides),1274
+Returns (cancelled product lines),8031
+Clean sales rows,521867
